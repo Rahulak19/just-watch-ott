@@ -1,0 +1,65 @@
+.row {
+  margin-top: var(--section-gap);
+}
+
+.head {
+  width: 100%;
+  max-width: var(--container);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+  margin-bottom: 10px;
+}
+
+.title {
+  font-size: clamp(1.12rem, 1.6vw, 1.45rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: var(--text-secondary);
+}
+
+.titleBar {
+  display: block;
+  width: 180px;
+  max-width: 50%;
+  height: 24px;
+  border-radius: 6px;
+}
+
+.scroller {
+  display: flex;
+  gap: clamp(8px, 1.1vw, 14px);
+  padding: 14px var(--gutter) 24px;
+  overflow: hidden;
+}
+
+.card {
+  flex: 0 0 auto;
+  width: clamp(124px, 30vw, 204px);
+}
+
+.backdrop .card {
+  width: clamp(240px, 62vw, 420px);
+}
+
+.art {
+  aspect-ratio: 2 / 3;
+  border-radius: var(--radius-md);
+}
+
+.backdrop .art {
+  aspect-ratio: 16 / 9;
+}
+
+.line {
+  width: 82%;
+  height: 12px;
+  margin-top: 12px;
+  border-radius: 6px;
+}
+
+.lineShort {
+  width: 46%;
+  height: 10px;
+  margin-top: 8px;
+  border-radius: 6px;
+}

@@ -1,0 +1,102 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+  width: 100%;
+  max-width: var(--container);
+  margin-inline: auto;
+  padding: clamp(28px, 4.5vw, 64px) var(--gutter) clamp(48px, 7vw, 96px);
+}
+
+.eyebrow {
+  width: 90px;
+  height: 14px;
+  border-radius: 6px;
+}
+
+.title {
+  width: min(460px, 82%);
+  height: clamp(38px, 5vw, 60px);
+  border-radius: 12px;
+}
+
+.lede {
+  width: min(560px, 92%);
+  height: 16px;
+  border-radius: 6px;
+}
+
+.field {
+  width: min(760px, 100%);
+  height: 56px;
+  margin-top: 10px;
+  border-radius: var(--radius-full);
+}
+
+.chips {
+  display: flex;
+  gap: 8px;
+  width: 100%;
+  max-width: 760px;
+  overflow: hidden;
+}
+
+.chip {
+  flex: 0 0 auto;
+  width: 88px;
+  height: 44px;
+  border-radius: var(--radius-full);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(124px, 1fr));
+  gap: clamp(18px, 2.4vw, 32px) clamp(10px, 1.4vw, 18px);
+  width: 100%;
+  margin-top: 14px;
+}
+
+.cell {
+  min-width: 0;
+}
+
+.art {
+  display: block;
+  aspect-ratio: 2 / 3;
+  border-radius: var(--radius-md);
+}
+
+.line {
+  display: block;
+  width: 84%;
+  height: 13px;
+  margin-top: 12px;
+  border-radius: 6px;
+}
+
+.lineShort {
+  display: block;
+  width: 48%;
+  height: 11px;
+  margin-top: 8px;
+  border-radius: 6px;
+}
+
+@media (min-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(auto-fill, minmax(148px, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(auto-fill, minmax(168px, 1fr));
+  }
+}
+
+@media (min-width: 1440px) {
+  .grid {
+    grid-template-columns: repeat(auto-fill, minmax(184px, 1fr));
+  }
+}
