@@ -33,7 +33,8 @@ const Banner:React.FC=()=>{
                 backgroundImage:`url('${IMAGE_URL}/${movie?.backdrop_path}')`,
                 backgroundSize:"cover",
                 backgroundPosition:"top center",
-                 backgroundRepeat:"no-repeat"
+                 backgroundRepeat:"no-repeat",
+                 
             }
         }>
             <div className="banner_contents_top">

@@ -39,6 +39,7 @@ const Row:React.FC<Props>=(props:Props)=>{
 
                         <img 
                     className={`row__poster ${rowProps.isLarge && "row__posterLarge"}`}
+                    loading="eager"
                     src={`${IMAGE_URL}${rowProps.isLarge?movie.poster_path:movie.backdrop_path}`}
                     alt={movie.title} />
                    
