@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { connection } from 'next/server';
 import { ContentRow } from '@/components/content/ContentRow';
 import { LazyRow } from '@/components/content/LazyRow';
 import { Hero } from '@/components/home/Hero';
@@ -36,6 +37,9 @@ export default async function DashboardPage() {
   }
 
   if (failure) {
+    // Never let a failed/empty build-time fetch become a cached ISR page:
+    // bailing out to dynamic rendering means the next request retries TMDB.
+    await connection();
     return (
       <main id="main" className="withNav">
         <CatalogError variant={failure} />
@@ -46,6 +50,7 @@ export default async function DashboardPage() {
   const featured = pickFeatured(trending) ?? pickFeatured(popular);
 
   if (!featured) {
+    await connection();
     return (
       <main id="main" className="withNav">
         <CatalogError variant="empty" />
