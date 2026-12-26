@@ -1,0 +1,74 @@
+.hero {
+  display: flex;
+  align-items: flex-end;
+  min-height: min(90svh, 900px);
+  padding: calc(var(--nav-h) + 28px) 0 clamp(28px, 6vh, 76px);
+  background:
+    radial-gradient(70% 90% at 78% 18%, rgba(255, 92, 53, 0.1), transparent 65%),
+    linear-gradient(180deg, #0d0f15 0%, var(--bg) 100%);
+}
+
+.heroContent {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  max-width: var(--container);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.eyebrow {
+  width: 150px;
+  height: 28px;
+  border-radius: var(--radius-full);
+}
+
+.title {
+  width: min(560px, 88%);
+  height: clamp(42px, 7vw, 76px);
+  margin-top: 6px;
+  border-radius: 12px;
+}
+
+.titleShort {
+  width: min(360px, 62%);
+  height: clamp(42px, 7vw, 76px);
+  border-radius: 12px;
+}
+
+.line {
+  width: min(520px, 92%);
+  height: 14px;
+  margin-top: 8px;
+  border-radius: 6px;
+}
+
+.lineShort {
+  width: min(400px, 70%);
+  height: 14px;
+  border-radius: 6px;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.button {
+  width: 150px;
+  height: 52px;
+  border-radius: var(--radius-full);
+}
+
+@media (max-width: 640px) {
+  .hero {
+    min-height: min(88svh, 760px);
+  }
+
+  .buttons > * {
+    flex: 1 1 130px;
+  }
+}
