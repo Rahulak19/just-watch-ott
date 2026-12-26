@@ -36,7 +36,7 @@ Browse trending movies, explore by genre, search instantly, open rich title page
 
 ## Quick start
 
-Requirements: **Node.js ≥ 20.9** (developed on Node 22) and npm.
+Requirements: **Node.js ≥ 26** (LTS, developed on Node 26.15.1) and npm ≥ 11.
 
 ```bash
 # 1. Install dependencies
